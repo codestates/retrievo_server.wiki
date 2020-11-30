@@ -1,7 +1,7 @@
 UI Design
 
 ### Landing
-** 추후 지정
+** 디자인 중
 
 ### Register
 ![](https://images.velog.io/images/scy0334/post/22a421c1-d38c-468d-9b67-51d971c47253/image.png)
