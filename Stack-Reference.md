@@ -49,7 +49,7 @@
 | AWS-S3  |  [https://aws.amazon.com/s3](https://aws.amazon.com/s3) |
 
 
-## CI/CD 
+## DevOps
 
 | NAME  |  WEBSITE |
 |---|---|
