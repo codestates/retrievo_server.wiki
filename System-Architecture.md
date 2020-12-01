@@ -1,0 +1,1 @@
+![](https://i.ibb.co/PjjytjP/Web-App-Reference-Architecture.png)
